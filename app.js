@@ -25,7 +25,7 @@ function verificarChute() {
                 let mensagemTentativas = `Você descobriu o número secreto com ${tentativas} ${tentNum}!`;
                 exibirTextoTela('p', mensagemTentativas);
                 document.getElementById('reiniciar').removeAttribute('disabled');
-                let imagem = document.querySelector('.container__imagem-pessoa');
+                let imagem = document.querySelector('.container__imagem-angrybird');
                 imagem.src = "./img/iaangrybird.png";
                 document.body.classList.add("acertou");
                 console.log('acertou');
