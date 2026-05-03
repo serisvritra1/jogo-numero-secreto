@@ -45,7 +45,7 @@ function reiniciarJogo() {
         tentativas = 1;
         exibirMensagemInicial();
         document.getElementById('reiniciar').setAttribute('disabled', true);
-        let imagem = document.querySelector('.container__imagem-pessoa');
+        let imagem = document.querySelector('.container__imagem-angrybird');
         imagem.src = "./img/angry-bird.png";
         document.body.classList.remove("acertou");
         
